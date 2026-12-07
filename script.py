@@ -1,2 +1,2 @@
 addition = 1 + 2 + 3
-print(addition)
+print("Le total est de : ", addition)
